@@ -7,7 +7,7 @@ import { Home } from "@/components/site/Home";
 import { WorkIndex, WorkDetail } from "@/components/site/Work";
 import { Cart } from "@/components/site/Cart";
 import { ConsentBanner } from "@/components/site/Consent";
-import { initAnalytics } from "@/lib/analytics";
+import { initAnalytics, trackView } from "@/lib/analytics";
 
 // Secondary views load as their own chunks — keeps the landing bundle lean.
 const Shop = lazy(() => import("@/components/site/Shop").then((m) => ({ default: m.Shop })));
@@ -24,7 +24,9 @@ function Shell() {
   });
   const [workId, setWorkId] = useState<string | null>(null);
 
-  useEffect(() => { initAnalytics(); }, []);
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- once, with the view the visitor landed on
+  useEffect(() => { initAnalytics(page); }, []);
+  useEffect(() => { trackView(page); }, [page]);
 
   const go = useCallback((p: string) => {
     setPage(p);

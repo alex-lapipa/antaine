@@ -54,7 +54,7 @@ export function ConsentBanner() {
         <div className="flex shrink-0 items-center justify-between gap-3 sm:flex-wrap sm:justify-start">
           <button
             onClick={() => decide(false)}
-            className="-my-2 py-2 font-mono text-[11px] uppercase tracking-label opacity-70 transition hover:opacity-100"
+            className="rounded-[var(--radius)] border border-[hsl(var(--bone))]/50 px-4 py-2.5 font-mono text-[11px] uppercase tracking-label transition hover:border-[hsl(var(--bone))] sm:px-5"
           >
             Essential only
           </button>

@@ -27,6 +27,7 @@ export function Footer({ go }: { go: (p: string) => void }) {
             <ul className="grid gap-2 text-sm opacity-80">
               <li><a href={`mailto:${BRAND.email}`} className="link-underline">{BRAND.email}</a></li>
               <li><a href={`https://instagram.com/${BRAND.instagram}`} target="_blank" rel="noreferrer" className="link-underline">@{BRAND.instagram}</a></li>
+              <li><a href={BRAND.youtube} target="_blank" rel="me noopener" className="link-underline">ANTAINE on YouTube</a></li>
               <li><a href="https://www.lapipa.ai" target="_blank" rel="noreferrer" className="link-underline">lapipa.ai</a></li>
               <li><a href={BRAND.lapipa} target="_blank" rel="noreferrer" className="link-underline">lapipa.io</a></li>
               <li className="opacity-60">{BRAND.location}</li>
