@@ -143,8 +143,8 @@ export function Home({ go }: { go: (p: string) => void }) {
       <section className="mx-auto grid max-w-[1400px] gap-3 px-4 pb-20 sm:px-8 md:grid-cols-2 md:gap-4">
         <button onClick={() => go("shop")} className="group relative overflow-hidden border border-[hsl(var(--ink))] bg-[hsl(var(--card))] p-8 text-left">
           <div className="font-mono text-[10px] tracking-label text-[hsl(var(--muted-foreground))]">01 — SHOP</div>
-          <div className="mt-3 font-display text-3xl leading-tight">Records, prints & objects</div>
-          <p className="mt-3 max-w-sm text-sm text-[hsl(var(--muted-foreground))]">Cassettes and vinyl, signed archival prints, and small-run cast objects. Shipped from Ireland.</p>
+          <div className="mt-3 font-display text-3xl leading-tight">Photographs, framed</div>
+          <p className="mt-3 max-w-sm text-sm text-[hsl(var(--muted-foreground))]">Black and white photographs from thirty years of boxes. Printed and framed when you order.</p>
           <span className="mt-6 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-label text-[hsl(var(--accent))]">Enter shop <ArrowUpRight className="h-4 w-4" /></span>
         </button>
         <button onClick={() => go("portal")} className="group relative overflow-hidden border border-[hsl(var(--ink))] bg-[hsl(var(--ink))] p-8 text-left text-[hsl(var(--bone))]">

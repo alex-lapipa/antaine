@@ -18,7 +18,7 @@ export function Cart() {
         {lines.length === 0 ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-2 p-8 text-center">
             <p className="font-display text-2xl italic">Nothing here yet</p>
-            <p className="font-mono text-[11px] tracking-label text-[hsl(var(--muted-foreground))]">Records, prints & objects in the shop.</p>
+            <p className="font-mono text-[11px] tracking-label text-[hsl(var(--muted-foreground))]">The photographs are in the shop.</p>
           </div>
         ) : (
           <>
