@@ -10,7 +10,7 @@ import os, re, html, json
 import pathlib
 REPO = str(pathlib.Path(__file__).resolve().parent.parent)
 PUB = os.path.join(REPO, "public")
-SITE = "https://antaine.xyz"
+SITE = "https://www.antaine.xyz"
 SHOP_URL = f"{SITE}/#shop"
 EMAIL = "alex@rmtv.io"
 IG = "antainereilly"
