@@ -51,7 +51,7 @@
   function show() {
     if (banner) return;
     banner = el("div", { id: "consent", role: "dialog", "aria-label": "Cookie and privacy consent" });
-    var p = el("p", {}, "We use essential cookies to run the shop and, with your consent, privacy-friendly, cookieless analytics to understand what resonates. No advertising trackers, no personal-data profiling. See our ");
+    var p = el("p", {}, "We use essential cookies to run the shop and, with your consent, privacy-friendly, cookieless analytics (Vercel Web Analytics) to understand what resonates. No advertising trackers, no personal-data profiling. See our ");
     p.appendChild(el("a", { href: PRIVACY, target: "_blank", rel: "noreferrer" }, "privacy policy"));
     p.appendChild(document.createTextNode("."));
     var row = el("div", {});
