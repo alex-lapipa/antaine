@@ -250,7 +250,7 @@ for handle,title,image,desc,price in DATA:
     <p class="story">{html.escape(story)}</p>
     <div class="price display">{price_line}</div>
     {sizes_html}
-    <a class="cta" href="{SHOP_URL}">View in the shop</a>
+    <a class="cta" href="/#shop/{handle}">View in the shop</a>
     <a class="cta ghost" href="mailto:{EMAIL}?subject=ANTAINE%20enquiry%20—%20{handle}">Enquire / commission</a>
     <p class="trust">Printed &amp; framed to order · shipped from the studio · free EU shipping · 14-day returns</p>
     <p class="spec">{html.escape(spec)}</p>
