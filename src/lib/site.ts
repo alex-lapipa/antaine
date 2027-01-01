@@ -19,6 +19,7 @@ export const BRAND = {
   location: "Working between Ireland & Asturias",
   email: "alex@rmtv.io",
   instagram: "antainereilly",
+  youtube: "https://www.youtube.com/@antainereilly",
   lapipa: "https://www.lapipa.io",
   established: "Views from the edges",
   statement:

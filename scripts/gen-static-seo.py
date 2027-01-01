@@ -14,6 +14,7 @@ SITE = "https://antaine.xyz"
 SHOP_URL = f"{SITE}/#shop"
 EMAIL = "alex@rmtv.io"
 IG = "antainereilly"
+YT = "https://www.youtube.com/@antainereilly"
 CDN = "https://cdn.shopify.com/s/files/1/1065/9482/8619/files/"
 
 def img(slug, v): return f"{CDN}{slug}?v={v}"
@@ -201,11 +202,11 @@ def foot():
     pol = "".join(f'<a href="{u}" rel="noreferrer">{l}</a>' for l,u in POLICIES)
     return f"""<footer class="foot"><div class="wrap">
 <div>© 2026 ANTAINE REILLY · ÉIRE ⁄ ESPAÑA · <a href="mailto:{EMAIL}">{EMAIL}</a></div>
-<div>{pol}<a href="/trade/">Trade</a></div></div></footer></body></html>"""
+<div>{pol}<a href="/trade/">Trade</a><a href="{YT}" target="_blank" rel="me noopener">YouTube</a></div></div></footer><script defer src="/consent.js"></script></body></html>"""
 
 def org_node():
     return {"@type":"Organization","@id":f"{SITE}/#organization","name":"ANTAINE","url":f"{SITE}/","email":EMAIL,
-            "sameAs":[f"https://www.instagram.com/{IG}","https://www.lapipa.io"]}
+            "sameAs":[f"https://www.instagram.com/{IG}",YT,"https://www.lapipa.io"]}
 
 # ---- product pages ----
 os.makedirs(os.path.join(PUB,"prints"),exist_ok=True)
@@ -249,7 +250,7 @@ for handle,title,image,desc,price in DATA:
     <p class="story">{html.escape(story)}</p>
     <div class="price display">{price_line}</div>
     {sizes_html}
-    <a class="cta" href="{SHOP_URL}">View in the shop</a>
+    <a class="cta" href="/#shop/{handle}">View in the shop</a>
     <a class="cta ghost" href="mailto:{EMAIL}?subject=ANTAINE%20enquiry%20—%20{handle}">Enquire / commission</a>
     <p class="trust">Printed &amp; framed to order · shipped from the studio · free EU shipping · 14-day returns</p>
     <p class="spec">{html.escape(spec)}</p>

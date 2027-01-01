@@ -31,7 +31,7 @@ export function ConsentBanner() {
       <div className="mx-auto flex max-w-[1400px] flex-col gap-3 px-4 py-3 sm:gap-4 sm:px-8 sm:py-5 md:flex-row md:items-center md:justify-between">
         {/* Mobile: one line, the essentials */}
         <p className="text-[13px] leading-snug opacity-80 sm:hidden">
-          Essential cookies only — analytics are cookieless and opt-in.{" "}
+          Essential cookies only — analytics (Vercel) are cookieless and opt-in.{" "}
           <a href={PRIVACY} target="_blank" rel="noreferrer" className="link-underline opacity-100 underline-offset-2">
             Privacy policy
           </a>
@@ -39,7 +39,7 @@ export function ConsentBanner() {
         {/* Desktop: unchanged */}
         <p className="hidden max-w-2xl text-sm leading-relaxed opacity-80 sm:block">
           We use essential cookies to run the shop and, with your consent, privacy-friendly,
-          cookieless analytics to understand what resonates. No advertising trackers, no
+          cookieless analytics (Vercel Web Analytics) to understand what resonates. No advertising trackers, no
           personal-data profiling. See our{" "}
           <a
             href={PRIVACY}
@@ -54,7 +54,7 @@ export function ConsentBanner() {
         <div className="flex shrink-0 items-center justify-between gap-3 sm:flex-wrap sm:justify-start">
           <button
             onClick={() => decide(false)}
-            className="-my-2 py-2 font-mono text-[11px] uppercase tracking-label opacity-70 transition hover:opacity-100"
+            className="rounded-[var(--radius)] border border-[hsl(var(--bone))]/50 px-4 py-2.5 font-mono text-[11px] uppercase tracking-label transition hover:border-[hsl(var(--bone))] sm:px-5"
           >
             Essential only
           </button>

@@ -14,5 +14,12 @@ changes, update `DATA` (or, better, refactor to fetch live from the Shopify Stor
 API at build time) and re-run. **Do not hand-edit the generated `public/prints/*` files** —
 they are build artifacts; regenerate instead.
 
-These pages are pure static (no JS, no cookies, no external fonts) — the low-risk bridge
+> **Before re-running:** the pages in `public/` are newer than `DATA`. PR #7 removed sizes
+> that fail the print-resolution check and set some pages to `noindex`, by editing the pages.
+> Running the script today would undo that on 30 pages and in the sitemap. Move those rules into `DATA` first.
+
+Each page loads `public/consent.js`: the cookie choice, shared with the React site, and the
+visit statistics, which load only after a yes.
+
+These pages are otherwise pure static (no cookies, no external fonts) — the low-risk bridge
 that makes the catalogue indexable ahead of the full React SSG migration.
