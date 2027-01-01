@@ -45,6 +45,7 @@ export function Footer({ go }: { go: (p: string) => void }) {
               <button onClick={openConsentSettings} className="link-underline -my-2 py-2 hover:opacity-100">Cookie settings</button>
             </li>
             <li><a href="/prints/" className="link-underline -my-2 inline-block py-2 hover:opacity-100">Print shop</a></li>
+            <li><a href="/videos/" className="link-underline -my-2 inline-block py-2 hover:opacity-100">Videos</a></li>
             <li><a href="/trade/" className="link-underline -my-2 inline-block py-2 hover:opacity-100">Trade &amp; hospitality</a></li>
           </ul>
         </div>

@@ -1,4 +1,4 @@
-# ANTAINE — https://antaine.xyz
+# ANTAINE — https://www.antaine.xyz
 # Canonical storefront of record. Commerce backend (antaine.myshopify.com) is set to noindex.
 
 User-agent: *
@@ -26,4 +26,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://antaine.xyz/sitemap.xml
+Sitemap: https://www.antaine.xyz/sitemap.xml
